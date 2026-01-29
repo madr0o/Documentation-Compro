@@ -16,7 +16,7 @@ const router = createRouter({
     {
       path: '/product',
       name: 'prodcut',
-      component: () => import('@pages/Product.vue')
+      component: () => import('@/pages/Inbox.vue')
     },
     {
       path: '/portfolio',
@@ -26,32 +26,12 @@ const router = createRouter({
     {
       path: '/order',
       name: 'order',
-      component: () => import('@pages/Order.vue')
+      component: () => import('@pages/Team.vue')
     },
     {
       path: '/customer',
       name: 'customer',
-      component: () => import('@pages/Customer.vue')
-    },
-    {
-      path: '/voucher',
-      name: 'voucher',
-      component: () => import('@pages/Voucher.vue')
-    },
-    {
-      path: '/setting',
-      name: 'setting',
-      component: () => import('@pages/Setting.vue')
-    },
-    {
-      path: '/faq',
-      name: 'faq',
-      component: () => import('@pages/Faq.vue')
-    },
-    {
-      path: '/user-management',
-      name: 'user-management',
-      component: () => import('@pages/UserManagement.vue')
+      component: () => import('@/pages/EducationDev.vue')
     },
   ]
 })

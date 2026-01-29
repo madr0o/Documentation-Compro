@@ -76,7 +76,7 @@ const closeSidebar = () => {
 
             <router-link to="/product" v-slot="{ isActive }">
               <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                Products
+                Inbox
               </div>
             </router-link>
 
@@ -88,31 +88,13 @@ const closeSidebar = () => {
 
             <router-link to="/order" v-slot="{ isActive }">
               <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                Orders
+                Team
               </div>
             </router-link>
 
             <router-link to="/customer" v-slot="{ isActive }">
               <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                Customers
-              </div>
-            </router-link>
-
-            <router-link to="/voucher" v-slot="{ isActive }">
-              <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                Vouchers
-              </div>
-            </router-link>
-
-            <router-link to="/setting" v-slot="{ isActive }">
-              <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                Settings
-              </div>
-            </router-link>
-
-            <router-link to="/faq" v-slot="{ isActive }">
-              <div class="menu-item" :class="isActive ? 'menu-active' : ''" @click="closeSidebar">
-                FAQ
+                Education Development
               </div>
             </router-link>
           </nav>

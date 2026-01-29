@@ -1,3 +1,9 @@
+<script setup>
+    import sidebarImg from '@/assets/sidebar.png'
+    import topbarImg from '@/assets/topbar.png'
+    import { EyeIcon, PencilSquareIcon, TrashIcon, ArrowPathIcon  } from '@heroicons/vue/24/outline'
+</script>
+
 <template>
     <div class="flex-col flex pb-10 justify-start gap-6">
         <div class="w-full border-b-1 border-gray-200">
@@ -46,13 +52,16 @@
         <div class="w-full border-b-1 border-gray-200">
             <h2 class="text-2xl font-medium">Icons</h2>
         </div>
-        <div class="flex justify-center">
-            <img :src="icons" alt="Menu-Img" class="w-50 flex items-center">
+        <div class="flex justify-center items-center gap-6">
+            <EyeIcon class="h-10 w-10"/>
+            <PencilSquareIcon class="h-10 w-10"/>
+            <TrashIcon class="h-10 w-10 text-red-500"/>
+            <ArrowPathIcon class="h-10 w-10"/>
         </div>
         <p>
             Berikut penjelasan fungsi dari masing-masing ikon aksi yang tersedia di dalam CMS:
         </p>
-        <div class="grid grid-cols-3 gap-4 divide-x divide-gray-200">
+        <div class="grid grid-cols-2 gap-6 divide-x divide-gray-200">
             <div class="flex flex-col justify-start gap-2 pr-2">
                 <p class="font-medium">Ikon Mata (View/Detail)</p>
                 <p>
@@ -71,6 +80,7 @@
                     kategori, harga, status, dan pengaturan lainnya.
                 </p>
             </div>
+            <div class="col-start-1 col-end-3 border-b-1"></div>
             <div class="flex flex-col justify-start gap-2 pr-2">
                 <p class="font-medium">Ikon Tong Sampah (Delete)</p>
                 <p>
@@ -80,12 +90,15 @@
                     dari penghapusan yang tidak disengaja.
                 </p>
             </div>
+            <div class="flex flex-col justify-start gap-2 pr-2">
+                <p class="font-medium">Ikon Panah Berputar (Refresh)</p>
+                <p>
+                    Berfungsi untuk memuat ulang (reload) data atau tampilan agar menampilkan 
+                    informasi terbaru. Biasanya icon ini digunakan saat pengguna ingin 
+                    memperbarui daftar data, status, atau konten tanpa harus me-refresh halaman 
+                    secara keseluruhan.
+                </p>
+            </div>
         </div>
     </div>
 </template>
-
-<script setup>
-    import sidebarImg from '@/assets/sidebar.png'
-    import topbarImg from '@/assets/topbar.png'
-    import icons from '@/assets/icons.png'
-</script>
